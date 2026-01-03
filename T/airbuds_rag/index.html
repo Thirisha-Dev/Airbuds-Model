@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AirBuds Premium Audio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-glow"></div>
+    
+    <header>
+        <nav>
+            <div class="logo">AirBuds</div>
+            <div class="nav-links">
+                <a href="#products">Products</a>
+                <a href="#features">Features</a>
+                <a href="#support">Support</a>
+            </div>
+            <button class="cart-btn">Cart (0)</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Sound. Reimagined.</h1>
+                <p>Experience the future of audio with our AI-powered recommendations.</p>
+                <button class="cta-btn" onclick="scrollToChat()">Find Your Perfect Data Match</button>
+            </div>
+            <div class="hero-image-placeholder">
+                <!-- In a real app, an image would go here. Using CSS shape/gradient for now -->
+                <div class="earbud-graphic"></div>
+            </div>
+        </section>
+
+        <section id="chat-interface" class="chat-section">
+            <div class="chat-container">
+                <div class="chat-header">
+                    <h2>AI Assistant</h2>
+                    <p>Ask about battery life, noise cancellation, or compare models.</p>
+                </div>
+                <div class="chat-messages" id="chat-messages">
+                    <div class="message bot">
+                        Hello! I'm your AirBuds assistant. Ask me anything to find the perfect pair for you.
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="user-input" placeholder="Type your question... (e.g., 'Which one is best for running?')">
+                    <button id="send-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="products-section">
+            <h2>Our Collection</h2>
+            <div class="product-grid" id="product-grid">
+                <!-- Products injected via JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AirBuds Inc. Designed for the Future.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

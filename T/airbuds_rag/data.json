@@ -1,0 +1,55 @@
+[
+    {
+        "id": "airbuds-air",
+        "name": "AirBuds Air",
+        "price": "$99",
+        "features": [
+            "24-hour battery life",
+            "Water resistant (IPX4)",
+            "Seamless pairing",
+            "Touch controls"
+        ],
+        "description": "The AirBuds Air offer the perfect balance of performance and affordability. With 24 hours of listening time and a comfortable fit, they are perfect for everyday use. Ideally suited for commuters and students.",
+        "category": "Earbuds"
+    },
+    {
+        "id": "airbuds-pro",
+        "name": "AirBuds Pro",
+        "price": "$199",
+        "features": [
+            "Active Noise Cancellation (ANC)",
+            "Transparency Mode",
+            "Individually customizable fit",
+            "Spatial Audio",
+            "30-hour battery life with case"
+        ],
+        "description": "Experience sound like never before with AirBuds Pro. Featuring world-class Active Noise Cancellation and Transparency mode, you control what you hear. The ergonomic design ensures a secure fit for workouts or long flights.",
+        "category": "In-Ear"
+    },
+    {
+        "id": "airbuds-max",
+        "name": "AirBuds Max",
+        "price": "$499",
+        "features": [
+            "Over-ear design",
+            "High-fidelity audio",
+            "Adaptive EQ",
+            "Active Noise Cancellation",
+            "20 hours of listening time on a single charge"
+        ],
+        "description": "AirBuds Max reimagine over-ear headphones. An Apple-designed dynamic driver provides high-fidelity audio. Every detail, from the canopy to the cushions, has been designed for an exceptional fit. Perfect for audiophiles.",
+        "category": "Over-Ear"
+    },
+    {
+        "id": "airbuds-lite",
+        "name": "AirBuds Lite",
+        "price": "$59",
+        "features": [
+            "18-hour battery life",
+            "Lightweight design",
+            "Basic noise isolation"
+        ],
+        "description": "The most affordable entry point into the AirBuds ecosystem. Lightweight, reliable, and decent sound quality for the price.",
+        "category": "Earbuds"
+    }
+]
